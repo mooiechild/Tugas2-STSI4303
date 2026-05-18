@@ -1,0 +1,4 @@
+{
+    "editor.autoClosingBrackets": "always",
+    "terminal.integrated.initialHintCopilotCli": false
+}
